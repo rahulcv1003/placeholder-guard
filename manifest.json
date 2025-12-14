@@ -1,0 +1,48 @@
+{
+    "manifest_version": 3,
+    "name": "Placeholder Guard",
+    "version": "1.0",
+    "description": "Automatically detects placeholder text in emails and chats before you send them.",
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "storage"
+    ],
+    "host_permissions": [
+        "*://mail.google.com/*",
+        "*://mail.zoho.com/*",
+        "*://web.whatsapp.com/*",
+        "<all_urls>"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "src/core/detector.js",
+                "src/content/ui.js",
+                "src/content/content_script.js"
+            ],
+            "run_at": "document_end",
+            "all_frames": true
+        }
+    ],
+    "options_ui": {
+        "page": "src/options/options.html",
+        "open_in_tab": false
+    },
+    "action": {
+        "default_popup": "src/popup/popup.html",
+        "default_icon": {
+            "16": "icons/icon16.png",
+            "48": "icons/icon48.png",
+            "128": "icons/icon128.png"
+        }
+    },
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    }
+}

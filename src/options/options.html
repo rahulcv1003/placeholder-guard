@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Placeholder Guard Options</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; padding: 20px; max-width: 600px; margin: 0 auto; }
+    h1 { color: #d93025; border-bottom: 2px solid #f1f3f4; padding-bottom: 10px; }
+    .container { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    textarea { width: 100%; height: 150px; padding: 10px; border: 1px solid #ddd; border-radius: 4px; font-family: monospace; }
+    button { background: #1a73e8; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; margin-top: 10px; font-weight: bold; }
+    button:hover { background: #1557b0; }
+    .status { margin-top: 10px; color: green; display: none; }
+    p { color: #5f6368; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Placeholder Guard Settings</h1>
+    <p>Add your custom placeholder phrases below, one per line.</p>
+    <textarea id="custom-phrases" placeholder="e.g. check later&#10;update price"></textarea>
+    <button id="save">Save Settings</button>
+    <div id="status" class="status">Settings saved.</div>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
